@@ -1,6 +1,33 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Lacrv — Pentester, Red Team, fsociety" width="100%" />
+  <img src="./assets/banner.png" alt="fsociety — Pentester, Red Team, CTF" width="100%" />
 </p>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="48%" valign="middle">
+      <img src="./assets/elliot.gif" alt="Elliot walking past the arcade shutters" width="100%" />
+    </td>
+    <td width="52%" valign="middle">
+      <strong>Stack</strong><br/><br/>
+      <table>
+        <tr>
+          <td>Offensive and network</td>
+          <td><code>Wireshark</code> &nbsp; <code>pwntools</code></td>
+        </tr>
+        <tr>
+          <td>Code</td>
+          <td><code>Python</code> &nbsp; <code>asyncio</code></td>
+        </tr>
+        <tr>
+          <td>Systems</td>
+          <td><code>Linux</code> &nbsp; <code>Bash</code> &nbsp; <code>Docker</code></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -10,16 +37,8 @@
 
 <br/>
 
-| Area | Tools |
-| :--- | :--- |
-| Offensive and network | Wireshark, pwntools |
-| Code | Python, asyncio |
-| Systems | Linux, Bash, Docker |
-
-<br/>
-
 <p align="center">
-  <img src="./assets/telemetry.svg" alt="GitHub activity for Lacrv" width="100%" />
+  <img src="./assets/telemetry.svg" alt="GitHub activity" width="100%" />
 </p>
 
 <p align="center">
