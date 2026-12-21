@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="315" viewBox="0 0 560 315" role="img" aria-label="Stack">
+  <rect width="560" height="315" rx="8" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="559" height="314" rx="8" fill="none" stroke="#E6EDF3" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="28" y="34" width="14" height="2" fill="#C9322C"/>
+  <text x="52" y="39" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="16" font-weight="500" fill="#E6EDF3">Stack</text>
+  <text x="532" y="39" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace" font-size="11.5" fill="#5C6570">7 tools</text>
+  <line x1="28" y1="60" x2="532" y2="60" stroke="#E6EDF3" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Row 1: Offensive & network -->
+  <text x="28" y="100" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.5" fill="#8D96A0">Offensive &amp; network</text>
+  <g transform="translate(232,78)">
+    <rect width="98" height="32" rx="6" fill="#131820" stroke="#E6EDF3" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="49" y="20" text-anchor="middle" font-family="'Cascadia Code',Consolas,monospace" font-size="12" fill="#E6EDF3">Wireshark</text>
+  </g>
+  <g transform="translate(340,78)">
+    <rect width="90" height="32" rx="6" fill="#131820" stroke="#E6EDF3" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="45" y="20" text-anchor="middle" font-family="'Cascadia Code',Consolas,monospace" font-size="12" fill="#E6EDF3">pwntools</text>
+  </g>
+  <line x1="28" y1="130" x2="532" y2="130" stroke="#E6EDF3" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- Row 2: Code & automation -->
+  <text x="28" y="170" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.5" fill="#8D96A0">Code &amp; automation</text>
+  <g transform="translate(232,148)">
+    <rect width="76" height="32" rx="6" fill="#131820" stroke="#E6EDF3" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="38" y="20" text-anchor="middle" font-family="'Cascadia Code',Consolas,monospace" font-size="12" fill="#E6EDF3">Python</text>
+  </g>
+  <g transform="translate(318,148)">
+    <rect width="84" height="32" rx="6" fill="#131820" stroke="#E6EDF3" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="42" y="20" text-anchor="middle" font-family="'Cascadia Code',Consolas,monospace" font-size="12" fill="#E6EDF3">asyncio</text>
+  </g>
+  <line x1="28" y1="200" x2="532" y2="200" stroke="#E6EDF3" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- Row 3: Systems & lab -->
+  <text x="28" y="240" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13.5" fill="#8D96A0">Systems &amp; lab</text>
+  <g transform="translate(232,218)">
+    <rect width="70" height="32" rx="6" fill="#131820" stroke="#E6EDF3" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="35" y="20" text-anchor="middle" font-family="'Cascadia Code',Consolas,monospace" font-size="12" fill="#E6EDF3">Linux</text>
+  </g>
+  <g transform="translate(312,218)">
+    <rect width="64" height="32" rx="6" fill="#131820" stroke="#E6EDF3" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="32" y="20" text-anchor="middle" font-family="'Cascadia Code',Consolas,monospace" font-size="12" fill="#E6EDF3">Bash</text>
+  </g>
+  <g transform="translate(386,218)">
+    <rect width="76" height="32" rx="6" fill="#131820" stroke="#E6EDF3" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="38" y="20" text-anchor="middle" font-family="'Cascadia Code',Consolas,monospace" font-size="12" fill="#E6EDF3">Docker</text>
+  </g>
+
+  <!-- Subtle bottom status line -->
+  <text x="28" y="286" font-family="'Cascadia Code',Consolas,monospace" font-size="11" fill="#5C6570">Role: <tspan fill="#E6EDF3">Pentester</tspan>  ·  Red Team  ·  CTF</text>
+</svg>
