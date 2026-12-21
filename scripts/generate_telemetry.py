@@ -153,7 +153,7 @@ def render_svg(data: dict) -> str:
             'font-size="11.5" fill="#5C6570">No public code repositories yet</text>'
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub activity for {escape(data['username'])}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub activity">
   <rect width="{width}" height="{height}" fill="#0D1117"/>
   <rect x="24" y="20" width="14" height="2" fill="#C9322C"/>
   <text x="48" y="25" font-family="'Segoe UI',-apple-system,sans-serif" font-size="16" font-weight="500" fill="#E6EDF3">Activity</text>
